@@ -1,25 +1,16 @@
-### Olá! Eu sou o Gabriel 👋
+# Hi, I'm Gabriel Scarin
 
-Sou especialista em dados e IA, com foco em transformar problemas complexos em soluções claras, escaláveis e úteis para o negócio.
+I'm a **Data Engineer at a global company**. I build reliable data pipelines and turn complex data problems into solutions people can use. My work spans data integration and processing, analytics and BI, and applied AI.
 
-Meu trabalho combina:
+## What I work on
 
-- **Engenharia de dados:** pipelines confiáveis, integração e processamento de dados em escala.
-- **Analytics e BI:** modelos, métricas e visualizações que apoiam decisões melhores.
-- **IA aplicada:** automações, RAG e agentes inteligentes conectados a dados e processos reais.
-- **Visão de produto e negócio:** traduzo necessidades estratégicas em soluções técnicas com impacto mensurável.
+- **Data engineering** — Building pipelines that integrate and process data at scale with Python, SQL, and Apache Spark.
+- **Analytics and BI** — Designing data models, metrics, and dashboards that help teams make decisions with confidence.
+- **Applied AI** — Exploring automation, retrieval-augmented generation (RAG), and AI agents connected to real data and workflows.
 
-Gosto de atuar na interseção entre estratégia e execução: entender o problema, construir a base certa, simplificar o complexo e entregar algo que as pessoas realmente consigam usar.
+## Projects
 
-**Tecnologias e temas:** Python · SQL · Spark · APIs · Cloud · BI · Machine Learning · GenAI · MLflow
+- [Spotify Listening History ETL](https://github.com/gscarin/spotify_api_etl) — A Python pipeline that pulls recently played tracks from the Spotify API, stores them in SQLite, and runs on a daily Apache Airflow schedule.
+- [Paperclip Agent Skills](https://github.com/gscarin/minicurso-paperclip-skills-aula-2) — A course companion with a starter collection of agent skills for automating common workflows.
 
-### O que você encontrará aqui
-
-- Experimentos e provas de conceito para resolver problemas reais;
-- Automação de processos e produtos orientados por dados;
-- Estudos sobre engenharia de dados, IA aplicada e sistemas inteligentes;
-- Documentação e padrões para construir soluções sustentáveis.
-
-Mais do que escrever código, acredito em criar clareza, gerar confiança nos dados e transformar tecnologia em decisões melhores.
-
-[LinkedIn](https://www.linkedin.com/in/gascarin/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/gascarin/)
